@@ -224,3 +224,7 @@ docs/img/            figuras do README
 ## Autor
 
 Danilo Djovano Selli Junior · [GitHub](https://github.com/DaniloSelliJunior)
+
+## Licença
+
+MIT. Veja [LICENSE](LICENSE).
